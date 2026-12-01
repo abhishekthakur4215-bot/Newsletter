@@ -1,0 +1,1005 @@
+
+/* GLOBAL CSS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #242424;
+  background: #ffffff;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+/* MAIN PAGE */
+
+.newsletter-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 0 40px 28px;
+  border: none;
+}
+
+/* MAIN HEADING */
+
+.main-heading {
+  text-align: center;
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #252525;
+}
+
+.main-heading span {
+  color: #bf4817;
+}
+
+/* NEWSLETTER SECTION */
+
+.newsletter-section h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 25px;
+   text-align: left;
+}
+
+/* SEARCH AND FILTER */
+
+.filter-section {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.search-box {
+  width: 350px;
+  height: 42px;
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 8px;
+  color: #222;
+  box-sizing: border-box;
+}
+
+.search-box input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+
+.search-box input::placeholder {
+  color: #929292;
+}
+
+.month-filter {
+  width: 210px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.month-filter label {
+  font-size: 14px;
+}
+
+.month-filter select {
+  height: 42px;
+  width: 100%;
+  padding: 0 10px;
+  border: 1px solid #c9c9c9;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  box-sizing: border-box;
+  
+}
+
+/* NEWSLETTER LIST */
+
+.newsletter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* NEWSLETTER CARD */
+
+.newsletter-card {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 24px;
+  align-items: start;
+  width: 100%;
+}
+
+/* PDF COVER PREVIEW */
+
+.newsletter-image {
+  width: 350px;
+  height: 496px;
+  position: relative;
+  overflow: hidden;
+  background: #f5f5f5;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+/* PDF PREVIEW CANVAS */
+
+.pdf-cover-preview {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  border: none;
+  background: #ffffff;
+  pointer-events: none;
+}
+
+.pdf-cover-link {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #bf4817;
+  color: #ffffff;
+  padding: 9px 15px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  z-index: 2;
+}
+
+
+/* NEWSLETTER DETAILS */
+
+.newsletter-details {
+  padding-top: 2px;
+  text-align: left;
+}
+
+.newsletter-details h3 {
+  font-size: 25px;
+  color: #00427f;
+  font-weight: 600;
+  margin-bottom: 18px;
+  line-height: 1.4;
+   text-align: left;
+}
+
+.description {
+  font-size: 17px;
+  line-height: 1.55;
+  color: #405064;
+  margin-bottom: 30px;
+   text-align: left;
+}
+
+/* CATEGORY */
+
+.category {
+  display: inline-block;
+  background: #ffebe3;
+  color: #34445a;
+  padding: 9px 14px;
+  border-radius: 22px;
+  font-size: 15px;
+  margin-bottom: 12px;
+  text-align: left;
+  margin-left: 0;
+
+}
+
+/* DATE AND VIEWS */
+
+.newsletter-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #777;
+  font-size: 19px;
+}
+
+/* NO RESULTS */
+
+.no-results {
+  text-align: center;
+  padding: 50px 10px;
+  color: #777;
+  font-size: 20px;
+}
+
+/* PAGINATION */
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 65px 0 30px;
+  flex-wrap: wrap;
+}
+
+.page-arrow,
+.page-number {
+  background: white;
+  border: none;
+  cursor: pointer;
+  color: #737373;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-arrow {
+  width: 35px;
+  height: 40px;
+}
+
+.page-arrow:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.page-number {
+  width: 40px;
+  height: 42px;
+  font-size: 18px;
+  border-radius: 9px;
+}
+
+.page-number.active {
+  border: 1px solid #c34213;
+  color: #222;
+}
+
+.showing-text {
+  margin-left: 30px;
+  font-size: 16px;
+  color: #727272;
+}
+
+/* SUBSCRIBE BUTTON */
+
+.subscribe-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.subscribe-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #bf4817;
+  color: white;
+  border: none;
+  border-radius: 11px;
+  padding: 17px 30px;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.subscribe-btn:hover {
+  background: #9f3510;
+}
+
+/* SUBSCRIBE MODAL */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 100;
+}
+
+.subscribe-modal {
+  position: relative;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 450px;
+}
+
+.subscribe-modal h2 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.subscribe-modal p {
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+
+.subscribe-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.subscribe-modal input {
+  height: 48px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  padding: 0 12px;
+  font-size: 16px;
+}
+
+.subscribe-modal form button {
+  height: 48px;
+  background: #bf4817;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.close-btn {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 768px) {
+  .newsletter-page {
+    padding: 0 18px 25px;
+  }
+
+  .main-heading {
+    font-size: 30px;
+    margin-bottom: 30px;
+  }
+
+  .newsletter-section h2 {
+    font-size: 28px;
+  }
+
+  .filter-section {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 30px;
+    gap: 15px;
+  }
+
+  .search-box,
+  .month-filter {
+    width: 100%;
+  }
+
+  .newsletter-card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .newsletter-image {
+    width: 100%;
+    max-width: 350px;
+    height: 450px;
+    margin: auto;
+  }
+
+  .newsletter-details h3 {
+    font-size: 21px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .pagination {
+    gap: 5px;
+    margin-top: 40px;
+  }
+
+  .showing-text {
+    width: 100%;
+    text-align: center;
+    margin: 10px 0 0;
+  }
+
+  .subscribe-btn {
+    font-size: 16px;
+    padding: 15px 20px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 400px) {
+  .main-heading {
+    font-size: 25px;
+  }
+
+  .newsletter-image {
+    height: 400px;
+  }
+
+  .subscribe-modal {
+    padding: 25px 18px;
+  }
+}
+/* PDF IMAGE CONTAINER */
+
+.newsletter-image {
+  position: relative;
+  overflow: hidden;
+}
+
+/* PDF CLICKABLE LINK */
+
+.pdf-preview-link {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* PDF PREVIEW */
+
+.pdf-cover-preview {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+  pointer-events: none;
+  overflow: hidden;
+  scrollbar-width: none;
+}
+
+/* HOVER OVERLAY */
+
+.pdf-hover-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* VIEW PDF TEXT */
+
+.pdf-hover-overlay span {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 12px 25px;
+  border: 2px solid white;
+  border-radius: 6px;
+}
+
+/* HOVER EFFECT */
+
+.pdf-preview-link:hover .pdf-hover-overlay,
+.pdf-preview-link:focus-visible .pdf-hover-overlay {
+  opacity: 1;
+}
+
+/* REMOVE LEFT AND RIGHT PAGE BORDER LINES */
+
+html,
+body,
+#root {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.newsletter-page,
+.newsletter-section {
+  border-left: none !important;
+  border-right: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove side lines created through pseudo-elements */
+
+.newsletter-page::before,
+.newsletter-page::after,
+.newsletter-section::before,
+.newsletter-section::after {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+
+/* =================================
+   POST NEWSLETTER FORM PAGE
+================================= */
+
+.post-newsletter-page {
+  width: 100%;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px 30px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+/* GO BACK BUTTON */
+
+.go-back-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0;
+  margin-bottom: 35px;
+  background: transparent;
+  border: none;
+  color: #2563eb;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.go-back-btn:hover {
+  color: #1d4ed8;
+}
+
+/* WRITE HEADING */
+
+.write-heading {
+  font-size: 34px;
+  font-weight: 700;
+  color: #202b3c;
+  margin: 0 0 10px;
+  text-align: left;
+}
+
+/* FORM TITLE */
+
+.post-form-title {
+  font-size: 23px;
+  font-weight: 600;
+  color: #202b3c;
+  margin: 0 0 30px;
+}
+
+/* FORM CONTAINER */
+
+.post-newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  width: 100%;
+}
+
+/* FORM GROUP */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+}
+
+.form-group label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #202b3c;
+}
+
+/* INPUT, SELECT AND TEXTAREA */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #202b3c;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input,
+.form-group select {
+  min-height: 48px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #2563eb;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #9ca3af;
+}
+
+.form-group textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* PDF UPLOAD BOX */
+
+.pdf-upload-box {
+  position: relative;
+  width: 100%;
+  min-height: 175px;
+  padding: 25px;
+  border: 2px dashed #cbd5e1;
+  border-radius: 9px;
+  background: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+/* HIDDEN FILE INPUT */
+
+.pdf-upload-box input[type="file"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 2;
+}
+
+/* UPLOAD CONTENT */
+
+.upload-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #2563eb;
+  pointer-events: none;
+}
+
+.upload-content p {
+  margin: 12px 0 5px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #202b3c;
+}
+
+.upload-content span {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* SELECTED PDF NAME */
+
+.selected-pdf {
+  position: relative;
+  z-index: 1;
+  margin: 12px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #15803d;
+  overflow-wrap: anywhere;
+}
+
+/* POST BUTTON */
+
+.post-submit-btn {
+  width: 190px;
+  min-height: 48px;
+  padding: 12px 20px;
+  margin-top: 5px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.post-submit-btn:hover {
+  background: #1d4ed8;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+  .post-newsletter-page {
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  .write-heading {
+    font-size: 29px;
+  }
+
+  .post-form-title {
+    font-size: 21px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .post-newsletter-page {
+    padding: 15px;
+    margin: 10px auto;
+  }
+
+  .go-back-btn {
+    margin-bottom: 25px;
+  }
+
+  .write-heading {
+    font-size: 26px;
+  }
+
+  .post-form-title {
+    font-size: 19px;
+  }
+
+  .post-newsletter-form {
+    gap: 18px;
+  }
+
+  .post-submit-btn {
+    width: 100%;
+  }
+
+  .pdf-upload-box {
+    padding: 20px 12px;
+  }
+
+}
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.cancel-btn,
+.post-btn {
+  min-width: 120px;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cancel-btn {
+  background: #ffffff;
+  color: #333333;
+  border: 1px solid #cccccc;
+}
+
+.cancel-btn:hover {
+  background: #f2f2f2;
+}
+
+.post-btn {
+  background:  #2563eb;
+  color: #ffffff;
+  border: 1px solid #087f5b;
+}
+
+.post-btn:hover {
+  background: #066747;
+}
+
+@media (max-width: 480px) {
+  .form-buttons {
+    gap: 10px;
+  }
+
+  .cancel-btn,
+  .post-btn {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+/* VALIDATION ERROR MESSAGE */
+
+.error-message {
+  display: block;
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 6px;
+  margin-bottom: 5px;
+}
+
+/* RED BORDER FOR INVALID INPUT */
+
+.input-error {
+  border: 1px solid #dc2626 !important;
+  outline: none;
+}
+
+/* CHARACTER COUNTER */
+
+.character-count {
+  text-align: right;
+  font-size: 12px;
+  color: #777;
+  margin-top: 6px;
+}
+
+/* DESCRIPTION TEXTAREA */
+
+.post-newsletter-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 15px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+/* SELECTED PDF */
+
+.selected-pdf {
+  font-size: 13px;
+  color: #26733b;
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+}
+
+/* FORM GROUP SPACING */
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* =================================
+   UPLOADED PDF COVER PREVIEW
+================================= */
+
+.uploaded-pdf-preview {
+  width: 100%;
+  margin-top: 25px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+  text-align: center;
+}
+
+.uploaded-pdf-preview h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #202b3c;
+  margin-bottom: 15px;
+}
+
+/* PDF FIRST PAGE PREVIEW */
+
+.uploaded-pdf-preview .pdf-cover-preview {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  max-height: 450px;
+  object-fit: contain;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+}
+
+/* SELECTED PDF NAME */
+
+.uploaded-pdf-preview .selected-pdf {
+  position: static;
+  margin-top: 15px;
+  color: #15803d;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* PDF FILE SIZE */
+
+.pdf-size {
+  margin-top: 7px;
+  color: #6b7280;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* PREVIEW RESPONSIVE */
+
+@media (max-width: 480px) {
+  .uploaded-pdf-preview {
+    padding: 15px 10px;
+  }
+
+  .uploaded-pdf-preview .pdf-cover-preview {
+    max-width: 100%;
+    max-height: 380px;
+  }
+}
+.required-star {
+  color: #f58220;
+  font-size: 18px;
+  font-weight: 700;
+  margin-left: 3px;
+}
+/* NO PDF AVAILABLE */
+
+.no-pdf {
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f5f5f5;
+  color: #777;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  text-align: center;
+
+  border-radius: 8px;
+}
